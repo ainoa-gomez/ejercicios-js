@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 14</title>
+</head>
+<body>
+    <h1>Rellena tu CV</h1>
+    <form>
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label for="Provincia">Provincia</label><br>
+            <select name="provincia" id="provincia">
+                <option value="valencia">Valencia</option>
+                <option value="barcelona">Barcelona</option>
+            </select><br><br>
+            <label for="dia">Fecha de nacimiento</label><br>
+            <input type="number" name="dia" id="dia"> de
+            <select name="mes" id="mes">
+                <option value="Enero">Enero</option>
+                <option value="Febrero">Febrero</option>
+            </select> de
+            <input type="number" name="anyo" id="anyo"><br><br>
+            <label for="temas">Temas de interés</label><br>
+            <select name="temas" id="temas" multiple>
+                <option value="bd">Administración de bases de datos</option>
+                <option value="analisis">Análisis y programación</option>
+                <option value="arquitectura">Arquitectura</option>
+                <option value="calidad">Calidad</option>
+                <option value="erp">ERP, CRM, Business Intelligence</option>
+            </select>
+        </fieldset>
+    </form>
+</body>
+</html>

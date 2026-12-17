@@ -1,0 +1,16 @@
+mezcla {
+    color:grey;
+    font-size:20px
+} 
+
+mezcla[resultado = "naranja"] {
+    color: orange;
+}
+
+mezcla[resultado = "gris"] {
+    color: grey;
+}
+
+mezcla[resultado = "verdeclaro"] {
+    color: lightgreen;
+}

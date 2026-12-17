@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 7</title>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut voluptatem rem asperiores amet veritatis itaque, facilis voluptates ipsa repellat nihil. Quae consequatur exercitationem enim voluptatem, voluptas quo laborum optio ad.</p>
+    <button id="boton-mostrar">Mostrar</button>
+    <button id="boton-ocultar">Ocultar</button>
+    <script>
+        let parrafo = document.querySelector("p");
+
+        let mostrar = document.getElementById("boton-mostrar");
+        let ocultar = document.getElementById("boton-ocultar");
+        
+        mostrar.addEventListener("click", function() {
+            parrafo.style.display = "block";
+        });
+
+        ocultar.addEventListener("click", function() {
+            parrafo.style.display = "none";
+        });
+    </script>
+</body>
+</html>

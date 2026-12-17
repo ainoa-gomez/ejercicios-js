@@ -1,0 +1,77 @@
+* {
+    font-family: "Times New Roman", Times, serif;
+}
+
+h1 {
+    color: #61a3a0;
+}
+
+.rojo {
+    color: #ff0000;
+}
+
+.destacado {
+    color: #e0ac00;
+}
+
+#subtitulo {
+    color: #0000ff
+}
+
+.rojo-subrayado {
+    color: #ff0000;
+    text-decoration: underline;
+    text-decoration-color: #ff0000;
+}
+
+.rojo-subrayado em {
+    color: #0000ff;
+}
+
+.especial {
+    color:#661883
+}
+
+caption {
+    color: #0000ff;
+}
+
+table {
+  border-collapse: collapse; /* Para que desaparezca el "doble borde" */
+}
+
+table, tr, td, th {
+    border: 1px solid black;
+}
+
+td, th {
+    padding: 5px;
+}
+
+tr .especial {
+    color: #e0ac00;
+}
+
+#negrita-amarilla {
+    color: #e0ac00;
+}
+
+td {
+    color: #176e01
+}
+
+th {
+    color: #ff0000;
+}
+
+#adicional {
+    color: #677534;
+}
+
+#especial {
+    color: hsl(308, 100%, 50%);
+}
+
+#enlace-verde {
+    color: #176e01
+}

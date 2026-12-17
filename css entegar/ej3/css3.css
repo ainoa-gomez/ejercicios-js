@@ -1,0 +1,18 @@
+div {
+    background-color: #ebecec;
+    border: 1px solid #b4b6b8;
+}
+
+p {
+    display: inline-block;
+}
+
+#anterior {
+    text-align: left;
+    margin-left: 15px;
+}
+
+#siguiente {
+    float: right;
+    margin-right: 15px;
+}

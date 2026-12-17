@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<continentes>
+    <continente>
+        <nombre>Europa</nombre>
+        <paises>
+            <pais>
+                <nombre>España</nombre>
+                <ciudades>
+                    <ciudad>
+                        <nombre>Valencia</nombre>
+                        <extension>4587km</extension>
+                        <pobrlacion>20.987</pobrlacion>
+                    </ciudad>
+                </ciudades>
+            </pais>
+        </paises>
+    </continente>
+    <continente>
+        <nombre>Asia</nombre>
+        <paises>
+            <pais>
+                <nombre>India</nombre>
+                <ciudades>
+                    <ciudad>
+                        <nombre>Nueva Delhi</nombre>
+                        <extension>5874km</extension>
+                        <pobrlacion>36.747</pobrlacion>
+                    </ciudad>
+                </ciudades>
+            </pais>
+        </paises>
+    </continente>
+</continentes>

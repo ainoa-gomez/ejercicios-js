@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 6</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button id="mostrar-imagen-a">Mostrar imagen A</button>
+    <button id="mostrar-imagen-b">Mostrar imagen B</button>
+
+    <img src="imagenA.jpeg" alt="imagenA">
+</body>
+<script>
+    let imagenBody = document.querySelector("img")
+
+    let imagenA = document.getElementById("mostrar-imagen-a");
+    let imagenB = document.getElementById("mostrar-imagen-b");
+
+    imagenA.addEventListener("click", function() {
+        imagenBody.setAttribute("src", "imagenA.jpeg")
+    });
+
+    imagenB.addEventListener("click", function() {
+        imagenBody.setAttribute("src", "imagenB.jpeg")
+    });
+</script>
+</html>
